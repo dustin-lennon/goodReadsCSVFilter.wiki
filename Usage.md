@@ -22,6 +22,28 @@ pnpm run start:gui
 - Results shown in organized cards with direct links to the generated Google Sheet
 - Includes the **AI Book Chat** tab (requires an Anthropic API key, configured via the in-app Settings modal) — a spoiler-aware discussion companion for whatever book you're currently reading
 
+### Screenshots
+
+**Processing results — total books, high-priority count, weight ratio:**
+
+![Book Processing results](images/gui-results.png)
+
+**High-priority series continuations, ranked by weight:**
+
+![High-priority books list](images/gui-high-priority-list.png)
+
+**Series progression timeline — read/in-progress/to-read breakdown per series:**
+
+![Series progression timeline](images/gui-series-timeline.png)
+
+**AI Book Chat — spoiler-aware discussion companion:**
+
+![Book Chat tab](images/gui-book-chat.png)
+
+**Settings — add your Anthropic API key for AI features:**
+
+![Settings modal](images/gui-settings.png)
+
 ## 📦 Standalone Executable
 
 ```bash
