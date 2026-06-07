@@ -48,4 +48,14 @@ If you have a `sheet-id.txt` from a previous run, place it in the same directory
 4. Select your GoodReads CSV export (Export your library from `goodreads.com/review/import`)
 5. The app analyzes your shelves, applies weighting, and writes results to a new (or existing) Google Sheet, then gives you a link to it
 
+## Optional: AI Book Chat (Anthropic API key)
+
+The GUI's **Book Chat** tab is a spoiler-aware discussion companion powered by Claude. It is **not** bundled with or proxied through the app — it calls the Anthropic API directly using a key **you provide and pay for yourself**.
+
+1. Get a key at [console.anthropic.com](https://console.anthropic.com/)
+2. In the GUI, click the gear icon → **Settings**, paste your key, save
+3. Usage is billed to your own Anthropic account
+
+If you skip this, every other feature (CSV analysis, weighting, Google Sheets export) still works fully — only Book Chat requires it.
+
 See **[Usage](Usage)** for the differences between the CLI, GUI, and standalone-executable modes, and **[Troubleshooting](Troubleshooting)** if something goes wrong.

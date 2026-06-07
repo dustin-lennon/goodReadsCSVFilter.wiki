@@ -12,6 +12,12 @@ xattr -cr "/Applications/GoodReads Book Weighting System.app"
 
 Then open it normally (or right-click → **Open** on first launch).
 
+## Windows: "Windows protected your PC"
+
+The released `.exe` (NSIS installer) isn't code-signed (no code-signing certificate), so Windows SmartScreen flags it as coming from an "Unknown publisher" — same root cause as the macOS warning above, just Windows' version of it.
+
+**Fix:** click **More info** → **Run anyway** to proceed with installation.
+
 ## "client_secret.json not found"
 
 - Confirm the file is in the right location for your run mode — see **[Getting Started](Getting-Started)**
